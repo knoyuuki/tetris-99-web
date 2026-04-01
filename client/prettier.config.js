@@ -1,0 +1,26 @@
+/** @type {import('prettier').Config} */
+export default {
+  semi: true,
+  singleQuote: true,
+  trailingComma: 'es5',
+  printWidth: 100,
+  tabWidth: 2,
+  useTabs: false,
+  bracketSpacing: true,
+  arrowParens: 'avoid',
+  endOfLine: 'lf',
+  overrides: [
+    {
+      files: '*.{ts,tsx}',
+      options: {
+        parser: 'typescript',
+      },
+    },
+    {
+      files: '*.{json,md}',
+      options: {
+        tabWidth: 2,
+      },
+    },
+  ],
+};
